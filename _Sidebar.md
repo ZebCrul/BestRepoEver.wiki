@@ -3,3 +3,4 @@ My Awesome NAV
 
 Socials
 - [[Contact]]
+- [[Portfolio]]
